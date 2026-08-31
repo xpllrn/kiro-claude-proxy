@@ -1,3 +1,5 @@
+
+
 # Kiro Claude Proxy
 
 A proxy server that exposes an **Anthropic-compatible API** backed by **Kiro's AWS CodeWhisperer**, letting you use Claude models with **Claude Code CLI** or any Anthropic-compatible client.
@@ -101,7 +103,7 @@ Add this configuration:
 ```json
 {
   "env": {
-    "ANTHROPIC_AUTH_TOKEN": "dummy",
+    "ANTHROPIC_API_KEY": "dummy",
     "ANTHROPIC_BASE_URL": "http://localhost:8080",
     "ANTHROPIC_MODEL": "claude-opus-4-6",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4-6",
